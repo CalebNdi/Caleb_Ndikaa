@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caleb Ndikaa Ngew, Accountant</title>
+<meta name="description" content="Accountant in Yaoundé. Reconciliation, financial reporting and nonprofit finance.">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--ink:#e8edf4;--muted:#9fadc0;--accent:#4fd1b5;--onaccent:#06221d;--line:#22304a;--soft:#131d31;--nav:rgba(11,18,32,.92)}
+:root[data-theme="light"]{color-scheme:light;--bg:#fff;--ink:#17202a;--muted:#566270;--accent:#0f4c5c;--onaccent:#fff;--line:#dfe4e8;--soft:#f3f6f7;--nav:rgba(255,255,255,.92)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+a{color:var(--accent)}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;padding-top:14px;padding-bottom:14px}
+nav a{text-decoration:none;font-size:15px}
+header .wrap{display:flex;gap:32px;align-items:center;justify-content:space-between;padding-top:64px;padding-bottom:56px}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:1.15rem;margin:12px 0 24px}
+.photo{width:200px;height:200px;object-fit:cover;border-radius:12px;flex:none}
+.btn{display:inline-block;padding:11px 20px;border:1px solid var(--accent);border-radius:6px;text-decoration:none;margin:0 8px 8px 0}
+.primary{background:var(--accent);color:var(--onaccent)}
+section{border-top:1px solid var(--line);padding:48px 0}
+h2{font-size:1.4rem;color:var(--accent);margin-bottom:20px}
+h3{font-size:1.05rem}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--soft);border-radius:8px;padding:20px}
+.card p{margin-top:8px}
+.item{margin-bottom:28px}
+.item:last-child{margin-bottom:0}
+.meta{color:var(--muted);font-size:.95rem;margin-bottom:6px}
+ul{padding-left:20px}
+li{margin-bottom:4px}
+footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding:24px 0}
+@media(max-width:600px){header .wrap{flex-direction:column-reverse;align-items:flex-start;padding-top:40px}.photo{width:140px;height:140px}}
+nav{position:sticky;top:0;background:var(--nav);z-index:2}
+nav .wrap{align-items:center}
+nav a.on{font-weight:700;text-decoration:underline;text-underline-offset:6px}
+#theme{margin-left:auto;font:inherit;font-size:14px;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:6px 14px;cursor:pointer}
+section{scroll-margin-top:100px}
+.bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;color:var(--accent)}
+.btn,.card{transition:transform .2s,border-color .2s}
+.card{border:1px solid var(--line)}
+.btn:hover,.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+@media(prefers-reduced-motion:no-preference){
+.trend{stroke-dasharray:1;animation:draw 2.5s ease-out both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.js section{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.js section.show{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+</head>
+<body>
+<svg class="bg" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g stroke="currentColor" opacity=".07" fill="none"><path d="M0 80H1440"/><path d="M0 160H1440"/><path d="M0 240H1440"/><path d="M0 320H1440"/><path d="M0 400H1440"/><path d="M0 480H1440"/><path d="M0 560H1440"/><path d="M0 640H1440"/><path d="M0 720H1440"/></g>
+<g fill="currentColor" opacity=".07"><rect x="40" y="740" width="42" height="60"/><rect x="135" y="705" width="42" height="95"/><rect x="230" y="720" width="42" height="80"/><rect x="325" y="670" width="42" height="130"/><rect x="420" y="685" width="42" height="115"/><rect x="515" y="630" width="42" height="170"/><rect x="610" y="650" width="42" height="150"/><rect x="705" y="590" width="42" height="210"/><rect x="800" y="605" width="42" height="195"/><rect x="895" y="540" width="42" height="260"/><rect x="990" y="555" width="42" height="245"/><rect x="1085" y="490" width="42" height="310"/><rect x="1180" y="500" width="42" height="300"/><rect x="1275" y="430" width="42" height="370"/><rect x="1370" y="450" width="42" height="350"/></g>
+<path class="trend" pathLength="1" fill="none" stroke="currentColor" stroke-width="3" opacity=".18" d="M0 690L150 640L250 665L380 570L500 595L640 480L760 510L900 390L1040 420L1180 290L1300 315L1440 180"/>
+</svg>
+<nav><div class="wrap"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a><button id="theme" type="button">Light mode</button></div></nav>
+
+<header><div class="wrap">
+  <div>
+    <h1>Caleb Ndikaa Ngew</h1>
+    <p class="lead">Accountant. Reconciliation, financial reporting and nonprofit finance.</p>
+    <a class="btn primary" href="#projects">View projects</a>
+    <a class="btn" href="mailto:calebndikaa@hotmail.com?subject=Request%20for%20your%20CV&amp;body=Hello%20Caleb%2C%0A%0AMay%20I%20have%20a%20copy%20of%20your%20CV%3F%0A%0AMy%20name%3A%0AOrganisation%3A%0AReason%3A">Request my CV</a>
+  </div>
+  <!-- Upload your image next to this file and name it photo.jpg. The space stays hidden until then. -->
+  <img class="photo" src="photo.jpg" alt="Caleb Ndikaa Ngew" onerror="this.remove()">
+</div></header>
+
+<main class="wrap">
+<section id="about">
+  <h2>About</h2>
+  <p>I am an Accountant at SIL Cameroon, based in Yaoundé, with over 3 years of accounting experience. I am interested in roles with international organisations and remote teams.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="cards">
+    <div class="card"><h3>Financial Analysis</h3><p>Each year, for three years and counting, I have done a comparative analysis of the financial statements of 32 microfinance institutions affiliated to CAMCCUL, checked performance ratios against COBAC rules and recommended improvements in risk areas.</p></div>
+    <div class="card"><h3>SYCEBNL statements</h3><p>Prepared the statements myself, from the general ledger and US GAAP reports through to the final statements.</p></div>
+    <div class="card"><h3>Finance policy, The Okwelians</h3><p>Wrote the finance policy, which my manager reviewed. Advised a developer on controls for the expense approval process. This was unpaid work.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="item">
+    <h3>Accountant, SIL Cameroon</h3><p class="meta">June 2024 to present</p>
+    <ul>
+      <li>Reconcile accounts and process corrections and transfers.</li>
+      <li>Control accounts receivable and payable, and manage fixed assets.</li>
+      <li>Contribute to monthly and year-end closing.</li>
+      <li>SIL's internal controllers from Dallas noted that audit documentation was provided within a short time.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Audit Associate (volunteer, remote), Abege Chartered Accountants</h3><p class="meta">May 2024 to present</p>
+    <ul>
+      <li>Audited four projects and reviewed controls at two NGOs in Bamenda.</li>
+      <li>Analyse financial statements of microfinance institutions.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Finance and Administration Consultant, IUCN Cameroon</h3><p class="meta">February to August 2023</p>
+    <ul>
+      <li>Reviewed financial reports and budgets for international projects against donor rules.</li>
+      <li>Reconciled bank and staff advance accounts.</li>
+      <li>Sorted accounting records for GIZ, GEF, UNDP and APEF Zakouma projects.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Finance Assistant (volunteer), The Okwelians</h3><p class="meta">March 2023 to April 2024</p>
+    <ul><li>Processed and analysed the financial report for the Teens Program for Excellence.</li></ul>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li><strong>Accounting:</strong> reconciliation, payables, receivables, fixed assets, US GAAP, SYCEBNL</li>
+    <li><strong>Software:</strong> NetSuite, QuickBooks Online, Microsoft Excel</li>
+    <li><strong>IFRS:</strong> studied, not used in my current role</li>
+    <li><strong>Languages:</strong> English (proficient), French (basic communication, not fluent)</li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education and training</h2>
+  <div class="item"><h3>BSc Accounting, The University of Bamenda</h3><p class="meta">October 2021 to December 2022. CGPA 3.57/4.00</p></div>
+  <div class="item"><h3>Higher National Diploma, FONAB Polytechnic Bamenda</h3><p class="meta">October 2019 to September 2021. CGPA 3.45/4.00</p></div>
+  <div class="item"><h3>Master's in Finance studies, American University of Beirut</h3><p class="meta">August to December 2023. Program not completed.</p></div>
+  <div class="item">
+    <h3>Training</h3>
+    <ul>
+      <li>QuickBooks Online ProAdvisor, December 2026</li>
+      <li>Power BI Fundamentals, DataCamp, April 2026</li>
+      <li>Certified Projects Officer Program, Centre for Project Innovation, June 2025</li>
+      <li>R workshop for data analysis (beginner), American University of Beirut, October 2023</li>
+      <li>Grant Writing and Resource Mobilisation, Cameroon Baptist Convention Social Ministry, January 2023</li>
+      <li>Financial Modelling and Valuation Analyst coursework, CFI, May 2022 (transcript only, no certificate)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:calebndikaa@hotmail.com">calebndikaa@hotmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/ngewndikaa" target="_blank" rel="noopener">linkedin.com/in/ngewndikaa</a></p>
+</section>
+</main>
+<footer><div class="wrap">Caleb Ndikaa Ngew, Yaoundé, Cameroon</div></footer>
+<script>
+const root=document.documentElement,btn=document.getElementById('theme');
+const label=()=>btn.textContent=root.dataset.theme==='light'?'Dark mode':'Light mode';
+label();
+btn.onclick=()=>{const t=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}label()};
+if('IntersectionObserver' in window){
+  const secs=document.querySelectorAll('main section'),links=document.querySelectorAll('nav a');
+  const reveal=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('show')),{threshold:0,rootMargin:'0px 0px -40px'});
+  const spy=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))),{rootMargin:'-30% 0px -60%'});
+  root.classList.add('js');
+  secs.forEach(s=>{reveal.observe(s);spy.observe(s)});
+}
+</script>
+</body>
+</html>
