@@ -50,6 +50,13 @@ section{scroll-margin-top:100px}
 .js section{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
 .js section.show{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.role{display:inline-block;margin-top:10px;font:italic 600 clamp(1.35rem,4vw,1.6rem)/1.2 Georgia,"Times New Roman",serif;letter-spacing:.04em;color:var(--accent);}
+h4{font-size:.95rem;color:var(--accent);margin:14px 0 4px}
+.logos{list-style:none;padding:8px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.logos li{width:150px;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;text-align:center;font-size:.9rem;background:var(--soft);border:1px solid var(--line);border-radius:12px}
+.logos img{max-width:100%;height:56px;object-fit:contain;background:#fff;border-radius:6px;padding:4px}
+@media(prefers-reduced-motion:no-preference){.logos li{animation:float 4.5s ease-in-out infinite}.logos li:hover{animation-play-state:paused}
+@keyframes float{0%,100%{transform:translateY(-6px)}50%{transform:translateY(6px)}}}
 </style>
 <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
 </head>
@@ -64,7 +71,8 @@ section{scroll-margin-top:100px}
 <header><div class="wrap">
   <div>
     <h1>Caleb Ndikaa Ngew</h1>
-    <p class="lead">Accountant. Reconciliation, financial reporting and nonprofit finance.</p>
+    <p class="role">Accountant</p>
+    <p class="lead">Reconciliation, financial reporting and nonprofit finance.</p>
     <a class="btn primary" href="#projects">View projects</a>
     <a class="btn" href="mailto:calebndikaa@hotmail.com?subject=Request%20for%20your%20CV&amp;body=Hello%20Caleb%2C%0A%0AMay%20I%20have%20a%20copy%20of%20your%20CV%3F%0A%0AMy%20name%3A%0AOrganisation%3A%0AReason%3A">Request my CV</a>
   </div>
@@ -91,31 +99,50 @@ section{scroll-margin-top:100px}
   <h2>Experience</h2>
   <div class="item">
     <h3>Accountant, SIL Cameroon</h3><p class="meta">June 2024 to present</p>
-    <ul>
-      <li>Reconcile accounts and process corrections and transfers.</li>
-      <li>Control accounts receivable and payable, and manage fixed assets.</li>
+    <h4>Reporting and close</h4><ul>
+      <li>Prepare SYCEBNL financial statements from NetSuite's US GAAP statements.</li>
+      <li>Reconcile accounts and process corrections and transfers to improve financial reporting.</li>
       <li>Contribute to monthly and year-end closing.</li>
       <li>SIL's internal controllers from Dallas noted that audit documentation was provided within a short time.</li>
+    </ul><h4>Accounts and assets</h4><ul>
+      <li>Control accounts receivable and accounts payable.</li>
+      <li>Manage fixed assets: acquisition, depreciation, revaluation, disposal and adjustments.</li>
+      <li>Process internal transfers within the branch, with other subsidiaries and for personal accounts.</li>
+    </ul><h4>Cash and mobile money</h4><ul>
+      <li>Filled in as finance clerk in July 2024, making approved XAF and USD cash, Orange Money and MTN Mobile Money payments, and receiving payments.</li>
+      <li>Made staff advance payments and reconciled them after each activity.</li>
+      <li>Prepared cash, Orange Money and MTN Mobile Money journals with daily cash counts.</li>
+    </ul><h4>Compliance and training</h4><ul>
+      <li>Trained non-finance staff on compliance procedures and best practices.</li>
+      <li>Researched tax policy compliance and provided feedback.</li>
+      <li>Filed electronic and physical source documents securely.</li>
     </ul>
   </div>
   <div class="item">
     <h3>Audit Associate (volunteer, remote), Abege Chartered Accountants</h3><p class="meta">May 2024 to present</p>
     <ul>
-      <li>Audited four projects and reviewed controls at two NGOs in Bamenda.</li>
-      <li>Analyse financial statements of microfinance institutions.</li>
+      <li>Audited four projects.</li>
+      <li>Reviewed controls at two NGOs in Bamenda, including board and staff meeting minutes and staff attendance.</li>
+      <li>Analyse the financial statements of 32 CAMCCUL-affiliated microfinance institutions and recommend improvements in risk areas.</li>
     </ul>
   </div>
   <div class="item">
     <h3>Finance and Administration Consultant, IUCN Cameroon</h3><p class="meta">February to August 2023</p>
     <ul>
-      <li>Reviewed financial reports and budgets for international projects against donor rules.</li>
-      <li>Reconciled bank and staff advance accounts.</li>
-      <li>Sorted accounting records for GIZ, GEF, UNDP and APEF Zakouma projects.</li>
+      <li>Scrutinised financial reports and budgets for international projects, identifying discrepancies in resource allocation and donor compliance.</li>
+      <li>Reconciled bank and staff advance accounts, improving reporting and policy compliance.</li>
+      <li>Prepared supplier invoices for payment.</li>
+      <li>Organised accounting records for GIZ, GEF, UNDP and APEF Zakouma projects.</li>
+      <li>Reclassified and filed source documents after audit and journal entries.</li>
+      <li>Worked mainly in French with French-speaking colleagues.</li>
     </ul>
   </div>
   <div class="item">
     <h3>Finance Assistant (volunteer), The Okwelians</h3><p class="meta">March 2023 to April 2024</p>
-    <ul><li>Processed and analysed the financial report for the Teens Program for Excellence.</li></ul>
+    <ul>
+      <li>Processed and analysed the financial report for the Teens Program for Excellence.</li>
+      <li>Wrote the finance policy and contributed to the finance section of the procedure manual.</li>
+    </ul>
   </div>
 </section>
 
@@ -133,7 +160,7 @@ section{scroll-margin-top:100px}
   <h2>Education and training</h2>
   <div class="item"><h3>BSc Accounting, The University of Bamenda</h3><p class="meta">October 2021 to December 2022. CGPA 3.57/4.00</p></div>
   <div class="item"><h3>Higher National Diploma, FONAB Polytechnic Bamenda</h3><p class="meta">October 2019 to September 2021. CGPA 3.45/4.00</p></div>
-  <div class="item"><h3>Master's in Finance studies, American University of Beirut</h3><p class="meta">August to December 2023. Program not completed.</p></div>
+  <div class="item"><h3>Master's in Finance studies, American University of Beirut</h3><p class="meta">August to December 2023. Program not completed.<br>Full scholarship: Mastercard Foundation Scholarship Program at AUB.</p></div>
   <div class="item">
     <h3>Training</h3>
     <ul>
@@ -145,6 +172,16 @@ section{scroll-margin-top:100px}
       <li>Financial Modelling and Valuation Analyst coursework, CFI, May 2022 (transcript only, no certificate)</li>
     </ul>
   </div>
+</section>
+
+<section id="affiliations">
+  <h2>Affiliations</h2>
+  <ul class="logos">
+    <li style="animation-delay:-0.0s"><img src="logo-sil.png" alt="" onerror="this.remove()"><span>SIL Cameroon</span></li>
+    <li style="animation-delay:-0.9s"><img src="logo-opendreams.png" alt="" onerror="this.remove()"><span>Open Dreams</span></li>
+    <li style="animation-delay:-1.8s"><img src="logo-okwelians.png" alt="" onerror="this.remove()"><span>The Okwelians</span></li>
+    <li style="animation-delay:-3.6s"><img src="logo-mastercard.png" alt="" onerror="this.remove()"><span>Mastercard Foundation Scholarship Program at AUB</span></li>
+  </ul>
 </section>
 
 <section id="contact">
